@@ -1,7 +1,7 @@
 # Docs!
 this is a simple wiki for the tiny language "Migel"
 ## Pages
-## [introduction]()
+## [introduction](https://github.com/Xerbin/Migel/wiki/Introduction)
 ### Migel basics
 
 ## [variables]()
