@@ -32,6 +32,9 @@ Your Migel code gets translated into (sometimes messy) JavaScript, which then ru
 {
 // this is a block. its usually used with things like statements (if/else) and functions
 }
+// semicolons are optional:
+a = "works!"
+b = "works too!";
 // this is a string, again, not usually used alone, but in variables or I/O
 string = "hello!"
 // and these are pretty self-explanatory 
