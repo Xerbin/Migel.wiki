@@ -4,18 +4,18 @@ this is a simple wiki for the tiny language "Migel"
 [introduction]()
 Migel basics
 ---
-[variables]()
+### [variables]()
 variable assignment with some tips
 ---
-[Input/Output]()
+### [Input/Output]()
 Working with I/O in terminal
 ---
-[if/else]()
+### [if/else]()
 working with conditional statements
 ---
-[loops]()
+### [loops]()
 working with loop and some tips
 ---
-[using Migel with JS]()
+#### [using Migel with JS]()
 making Migel more useful with JS
 ---
