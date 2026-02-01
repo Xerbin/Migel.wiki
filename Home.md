@@ -1,6 +1,6 @@
 # Docs!
 this is a simple wiki for the tiny language "Migel"
-##Pages
+## Pages
 [introduction]()
 [variables]()
 [Input/Output]()
