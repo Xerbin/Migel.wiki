@@ -1,13 +1,13 @@
 # Docs!
 this is a simple wiki for the tiny language "Migel"
 ## Pages
-## [introduction](https://github.com/Xerbin/Migel/wiki/Introduction)
+## [introduction](https://github.com/Xerbin/Migel/wiki/01---Introduction)
 ### Migel basics
 
-## [variables]()
+## [variables](https://github.com/Xerbin/Migel/wiki/02-%E2%80%90-variables)
 ### variable assignment with some tips
 
-## [Input/Output]()
+## [Input/Output](https://github.com/Xerbin/Migel/wiki/03-%E2%80%90-Input-Output)
 ### Working with I/O in terminal
 
 ## [if/else]()
