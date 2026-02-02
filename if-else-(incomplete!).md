@@ -1,7 +1,7 @@
 # conditional statements
 to make a program, you'll probably need to check for different things, such as: is variable a equal to b? is the answer given by the user is the expected answer? etc.
 to do all of these, we use **conditional statements**
-> as mentioned in the introduction, Migel has a built-in boolean, but its recommended you just use 0 (false) and 1 (true)
+> as mentioned in the introduction, Migel has built-in boolean, but its recommended you just use 0 (false) and 1 (true)
 ## syntax
 ```Migel
 // a single "if" statement
