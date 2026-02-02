@@ -15,7 +15,7 @@ this is a simple wiki for the tiny language "Migel"
 ### working with conditional statements
 
 ## [loops]()
-### working with loop and some tips
+### working with loops and some tips
 
 ## [using Migel with JS]()
 ### making Migel more useful with JS
