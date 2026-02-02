@@ -8,10 +8,8 @@ to do all of these, we use **conditional statements**
 // this statement is always true because of the 1 here
 if (1) {
   write("its true!")
-
 // and there's also "else", which is only executed when the "if" fails
 } else {
-
 // but since the condition for our "if" here is always true, you shouldn't see this get printed
   write("you don't see this")
 }
