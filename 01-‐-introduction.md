@@ -6,14 +6,13 @@
 {
 // this is a block. its usually used with things like statements (if/else) and functions
 }
-// semicolons are optional:
+// semicolons are optional (as god intended):
 a = "works!"
 b = "works too!";
-// this is a string, again, not usually used alone, but in variables or I/O
-string = "hello!"
 // and these are pretty self-explanatory 
 integer = 10
 float = 10.10
+string = "hello!"
 // booleans are handled in JS and in here,
 // even though there are true and false definitions in the built-in js file, its recommended to just use 0/1
 boolean = 1
