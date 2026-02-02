@@ -18,3 +18,6 @@ this is a simple wiki for the tiny language "Migel"
 
 ## [using Migel with JS]()
 ### making Migel more useful with JS
+
+## [stdlib]()
+### tutorials and notes about the stdlib, "charcoal"
