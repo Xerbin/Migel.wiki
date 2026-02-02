@@ -37,7 +37,7 @@ while(x) {
     write("not 5!")
   }
 }
-// this while loop prints the text while the variable 'y' isn't 5
+// this while loop prints the text until the variable 'y' is 5
 
 // you can also make an infinite while loop like this:
 while(1) {
