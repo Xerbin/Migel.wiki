@@ -14,7 +14,8 @@ string = "hello!"
 // and these are pretty self-explanatory 
 integer = 10
 float = 10.10
-// booleans are handled in JS and in here, you can just use 0/1
+// booleans are handled in JS and in here,
+// even though there are true and false definitions in the built-in js file, its recommended to just use 0/1
 boolean = 1
 ```
 and thats it for the basic syntax!
